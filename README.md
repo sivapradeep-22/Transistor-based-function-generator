@@ -19,4 +19,42 @@ The function generator was physically constructed and tested on a breadboard usi
 
 *Figure 1: Physical implementation of the transistor-based function generator.*
 
+![Function Generator Hardware](Picture2.jpg)
+
+*Figure 2: Alternate view of the assembled function generator, highlighting the component arrangement and breadboard connections.*
+
+## ⚡ Key Features
+
+- **Three Waveform Outputs:** Generates square, triangular, and sine-like waveforms.
+- **Discrete Transistor Design:** Uses BC547B NPN transistors without dedicated function generator ICs or operational amplifiers.
+- **Four Frequency Ranges:** Supports selectable frequency ranges using four capacitor pairs (1 µF, 100 nF, 10 nF, and 1 nF).
+- **Adjustable Bias:** Incorporates a 100 kΩ potentiometer for bias adjustment.
+- **Single Supply Operation:** Operates using a 9V DC power supply.
+- **Simulation and Hardware:** Designed and simulated using LTspice and physically implemented on a breadboard.
+
+## ⚙️ Circuit Architecture
+
+The function generator consists of three primary stages:
+
+### 1. Transistor-Based Oscillator
+A transistor-based astable multivibrator using BC547B NPN transistors generates a periodic switching signal. The oscillation frequency is determined by the RC timing network.
+
+### 2. RC Waveform Processing
+An RC network processes the generated signal to produce a triangular-like waveform. The output characteristics depend on the resistance, capacitance, and operating frequency.
+
+### 3. Transistor-Based Sine-Wave Shaping
+A nonlinear transistor stage modifies the waveform to obtain a sine-like output. The shaping process utilises the nonlinear characteristics of BC547B transistors.
+
+### Frequency Selection
+
+Four selectable capacitor pairs are used to obtain different frequency ranges:
+
+- 1 µF
+- 100 nF
+- 10 nF
+- 1 nF
+
+A 100 kΩ potentiometer provides bias adjustment to the oscillator stage.
+
+
 
