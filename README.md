@@ -11,4 +11,12 @@ The system operates using a single 9V DC supply and provides four selectable fre
 
 The circuit was designed and simulated using LTspice before being physically implemented and tested on a breadboard.
 
+## 📷 Hardware Implementation
+
+The function generator was physically constructed and tested on a breadboard using discrete electronic components.
+
+![Function Generator Hardware](Picture1.jpg)
+
+*Figure 1: Physical implementation of the transistor-based function generator.*
+
 
