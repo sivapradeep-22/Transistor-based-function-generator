@@ -1,2 +1,14 @@
 # Transistor-based-function-generator
-A transistor-based analog function generator built using discrete components without ICs or op-amps. Generates square, triangular, and sine waveforms. Designed, simulated in LTspice, and successfully implemented as a working hardware prototype.
+A transistor-based function generator capable of generating square, triangular, and sine-like waveforms using discrete electronic components.
+
+ ## Project Overview
+
+This project focuses on the design and implementation of a discrete transistor-based function generator using BC547B NPN transistors and passive electronic components.
+
+The circuit generates three types of waveforms: square, triangular, and sine-like. It uses a transistor-based oscillator, RC waveform-processing networks, and a nonlinear transistor stage to generate the respective outputs.
+
+The system operates using a single 9V DC supply and provides four selectable frequency ranges through capacitor switching.
+
+The circuit was designed and simulated using LTspice before being physically implemented and tested on a breadboard.
+
+
