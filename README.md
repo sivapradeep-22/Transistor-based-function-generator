@@ -56,5 +56,15 @@ Four selectable capacitor pairs are used to obtain different frequency ranges:
 
 A 100 kΩ potentiometer provides bias adjustment to the oscillator stage.
 
+## 🔌 Circuit Schematic
+
+The complete circuit consists of a transistor-based oscillator and subsequent waveform-processing stages.
+
+The schematic illustrates the interconnection of the BC547B transistors, RC timing networks, capacitor-selection switches, and waveform-shaping circuitry.
+
+![Circuit Schematic](Schematic.png)
+
+*Figure 3: Complete transistor-based function generator circuit schematic.*
+
 
 
